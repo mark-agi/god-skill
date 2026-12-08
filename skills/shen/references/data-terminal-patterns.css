@@ -1,0 +1,185 @@
+/* ============================================================================
+   「神」 (shen) v2.0 — Data-Dense Pro Terminal Patterns
+   Apple Stocks × TradingView Hybrid Grammar (Light #F5F5F7 + Dark #060608)
+   Use alongside references/tokens-and-components.css
+   ============================================================================ */
+
+/* 1. PROMINENT SPOTLIGHT SEARCH BAR WITH INSTANT ZERO-QUERY RECOMMENDATIONS */
+.shen-spotlight-box {
+  position: relative;
+  flex: 1 1 460px;
+  max-width: 640px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+  z-index: 70;
+  transition: border-color 0.18s ease, box-shadow 0.22s var(--apple-ease);
+}
+[data-theme='light'] .shen-spotlight-box {
+  background: #ffffff;
+  border-color: rgba(10, 10, 12, 0.14);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.065), inset 0 1px 0 #ffffff;
+}
+.shen-spotlight-box.is-focused {
+  border-color: var(--ink-strong);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.24);
+}
+.shen-spotlight-box input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: transparent;
+  color: var(--ink-strong);
+  font-size: 14.5px;
+  outline: none;
+}
+.shen-spotlight-kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 7px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  background: var(--surface-2);
+  border: 1px solid var(--line-strong);
+}
+.shen-spotlight-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(820px, calc(100vw - 32px));
+  max-height: 520px;
+  overflow-y: auto;
+  border-radius: 26px;
+  padding: 18px 20px;
+  background: var(--glass-bg-strong);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(34px) saturate(190%);
+  -webkit-backdrop-filter: blur(34px) saturate(190%);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.42), var(--glass-rim);
+  z-index: 90;
+}
+[data-theme='light'] .shen-spotlight-dropdown {
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(10, 10, 12, 0.11);
+  box-shadow: 0 28px 72px rgba(15, 23, 42, 0.16), inset 0 1px 0 #ffffff;
+}
+
+/* 2. ARCHITECTURAL 1px HAIRLINE QUOTE & KPI BENTO MATRIX (ZERO NESTED BOXES) */
+.shen-quote-bento {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 1160px) {
+  .shen-quote-bento { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .shen-quote-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.shen-qb-cell {
+  padding: 18px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  min-width: 0;
+}
+.shen-qb-cell:nth-child(6n) { border-right: none; }
+.shen-qb-cell:nth-last-child(-n + 6) { border-bottom: none; }
+.shen-qb-lbl {
+  font-size: 11.5px;
+  font-weight: 550;
+  color: var(--ink-muted);
+}
+.shen-qb-val {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ink-strong);
+  font-variant-numeric: tabular-nums;
+}
+.shen-qb-sub {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 3. VISUAL QUANTITATIVE RANGE & PERCENTILE TRACK (52W / PE BAND) */
+.shen-range-track {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--line-strong);
+}
+.shen-range-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 999px;
+  background: var(--ink-strong);
+  opacity: 0.26;
+}
+.shen-range-median-tick {
+  position: absolute;
+  top: -4px;
+  width: 2px;
+  height: 14px;
+  background: var(--ink-muted);
+  transform: translateX(-50%);
+}
+.shen-range-thumb {
+  position: absolute;
+  top: 50%;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--ink-strong);
+  border: 2px solid var(--surface);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.26);
+  transform: translate(-50%, -50%);
+}
+
+/* 4. MONOCHROME SEGMENTED PILL TOOLBAR (PRO CHART / WORKSPACE) */
+.shen-tv-seg {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  gap: 2px;
+}
+.shen-tv-seg-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 11.5px;
+  font-weight: 550;
+  padding: 4px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, transform 90ms var(--apple-press);
+}
+.shen-tv-seg-btn:active { transform: scale(0.965); }
+.shen-tv-seg-btn.is-active {
+  background: var(--surface);
+  color: var(--ink-strong);
+  font-weight: 680;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+[data-theme='dark'] .shen-tv-seg-btn.is-active {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}

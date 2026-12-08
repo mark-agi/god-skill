@@ -1,0 +1,303 @@
+/* ============================================================================
+   「神」 (shen) — Apple Liquid Glass Master Design Tokens & Core Components
+   Battle-tested across dual-theme Light (#F5F5F7) & Dark (#060608) production UI.
+   ============================================================================ */
+
+/* 1. DUAL-THEME ROOT TOKENS (Zero Unexplained Yellow / Amber) */
+:root {
+  --bg: #060608;
+  --bg-elev: #0e0e12;
+  --surface: #111115;
+  --surface-2: #18181d;
+  --ink: #f5f5f7;
+  --ink-strong: #ffffff;
+  --ink-muted: #98989f;
+  --line: rgba(255, 255, 255, 0.09);
+  --line-strong: rgba(255, 255, 255, 0.18);
+  --emerald: #30d158;
+  --crimson: #ff453a;
+  --glass-bg: rgba(22, 22, 27, 0.64);
+  --glass-bg-strong: rgba(28, 28, 34, 0.82);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-rim: inset 0 1px 0 rgba(255, 255, 255, 0.20);
+  --glass-shadow: 0 20px 48px rgba(0, 0, 0, 0.48);
+  --apple-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --apple-press: cubic-bezier(0.2, 0.8, 0.2, 1);
+  font-optical-sizing: auto;
+}
+
+[data-theme='light'] {
+  --bg: #f5f5f7;
+  --bg-elev: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f5f5f7;
+  --ink: #1d1d1f;
+  --ink-strong: #0a0a0c;
+  --ink-muted: #6e6e73;
+  --line: rgba(0, 0, 0, 0.075);
+  --line-strong: rgba(0, 0, 0, 0.14);
+  --emerald: #16a34a;
+  --crimson: #dc2626;
+  --glass-bg: rgba(255, 255, 255, 0.72);
+  --glass-bg-strong: rgba(255, 255, 255, 0.90);
+  --glass-border: rgba(0, 0, 0, 0.08);
+  --glass-rim: inset 0 1px 0 rgba(255, 255, 255, 0.96);
+  --glass-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.mono {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 2. FLOATING LIQUID GLASS SINGLE-BAR DOCK HEADER */
+.apple-dock-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  padding: 12px 20px 10px;
+  background: linear-gradient(180deg, var(--bg) 62%, transparent 100%);
+  pointer-events: none;
+}
+
+.apple-dock-shell {
+  pointer-events: auto;
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(28px) saturate(185%);
+  -webkit-backdrop-filter: blur(28px) saturate(185%);
+  box-shadow: var(--glass-shadow), var(--glass-rim);
+}
+
+.apple-dock-tabs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+}
+[data-theme='light'] .apple-dock-tabs {
+  background: rgba(10, 10, 12, 0.04);
+}
+
+.apple-dock-tab {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 13px;
+  font-weight: 550;
+  letter-spacing: -0.01em;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.18s ease, background 0.22s var(--apple-ease), transform 95ms var(--apple-press);
+}
+.apple-dock-tab:active { transform: scale(0.97); }
+.apple-dock-tab.is-active {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-weight: 650;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+[data-theme='light'] .apple-dock-tab.is-active {
+  background: #ffffff;
+  color: #0a0a0c;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08), inset 0 1px 0 #ffffff;
+}
+
+/* 3. CUSTOM LIQUID GLASS PILL DROPDOWN (Zero Native <select> Clipping) */
+.apple-dd-wrap { position: relative; display: inline-block; }
+.apple-dd-trigger {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 550;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.16s ease, border-color 0.16s ease, transform 90ms var(--apple-press);
+}
+.apple-dd-trigger:hover, .apple-dd-trigger.is-open { border-color: var(--ink-strong); background: var(--surface); }
+.apple-dd-trigger:active { transform: scale(0.97); }
+.apple-dd-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 90;
+  padding: 6px;
+  border-radius: 20px;
+  background: var(--glass-bg-strong);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(32px) saturate(190%);
+  -webkit-backdrop-filter: blur(32px) saturate(190%);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.36), var(--glass-rim);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  animation: appleDdPop 0.16s var(--apple-ease);
+}
+[data-theme='light'] .apple-dd-menu {
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.14), inset 0 1px 0 #ffffff;
+}
+@keyframes appleDdPop {
+  from { opacity: 0; transform: translateY(-4px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.apple-dd-item {
+  appearance: none;
+  border: none;
+  background: transparent;
+  width: 100%;
+  text-align: left;
+  padding: 9px 12px;
+  border-radius: 13px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--ink);
+  transition: background 0.14s ease;
+}
+.apple-dd-item:hover:not(:disabled) { background: rgba(255, 255, 255, 0.09); }
+[data-theme='light'] .apple-dd-item:hover:not(:disabled) { background: rgba(10, 10, 12, 0.055); }
+.apple-dd-item.is-selected { background: rgba(255, 255, 255, 0.13); color: var(--ink-strong); }
+[data-theme='light'] .apple-dd-item.is-selected { background: rgba(10, 10, 12, 0.075); color: #0a0a0c; }
+
+/* 4. MONOCHROME MULTI-SELECT CHIPS (Progressive Disclosure without Feature Loss) */
+.apple-multi-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface-2);
+  color: var(--ink-muted);
+  font-size: 12.5px;
+  font-weight: 550;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 90ms var(--apple-press);
+}
+.apple-multi-chip:active { transform: scale(0.965); }
+.apple-multi-chip.is-on { background: #ffffff; color: #0a0a0c; border-color: #ffffff; font-weight: 650; }
+[data-theme='light'] .apple-multi-chip.is-on { background: #0a0a0c; color: #ffffff; border-color: #0a0a0c; }
+
+/* 5. KEYNOTE 2x3 PROOF METRICS GRID */
+.apple-proof-metrics-6 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 22px;
+}
+.apple-proof-stat strong {
+  display: block;
+  font-size: clamp(38px, 4.4vw, 56px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--ink-strong);
+}
+.apple-proof-stat span {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+.apple-proof-stat.is-subrow { padding-top: 22px; border-top: 1px solid var(--line); }
+
+/* 6. BRUSHED-TITANIUM WALLET HERO CARD */
+.apple-titanium-wallet-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  padding: 30px 32px;
+  background: linear-gradient(135deg, #2b2d33 0%, #191a1f 48%, #26282e 100%);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  color: #f5f5f7;
+}
+[data-theme='light'] .apple-titanium-wallet-card {
+  background: linear-gradient(128deg, #cfd4dc 0%, #eceff3 46%, #c6cbd4 100%);
+  border: 1px solid rgba(10, 10, 12, 0.12);
+  box-shadow: 0 22px 52px rgba(15, 23, 42, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.94);
+  color: #0a0a0c;
+}
+
+/* 7. LIQUID GLASS INTERACTIVE TIMELINE SCRUBBER */
+.apple-scrubber-bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(22px) saturate(180%);
+  box-shadow: var(--glass-rim);
+}
+.apple-scrubber-range {
+  flex: 1;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--line-strong);
+  outline: none;
+  cursor: grab;
+}
+.apple-scrubber-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid rgba(10, 10, 12, 0.18);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* 8. MACOS TAHOE FROSTED ADMIN SIDEBAR */
+.apple-admin-layout { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 20px; align-items: start; }
+.apple-admin-sidebar {
+  position: sticky;
+  top: 84px;
+  border-radius: 24px;
+  padding: 12px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(28px) saturate(185%);
+  box-shadow: var(--glass-shadow), var(--glass-rim);
+}
+
+/* 9. RESPECT REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

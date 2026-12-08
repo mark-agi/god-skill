@@ -1,0 +1,5 @@
+interface:
+  display_name: "首页神 (ShouyeShen) v2.0 · 工程写实级 4K 滚动电影首页"
+  short_description: "苹果纪录片级 4K 实景滚动电影首页：物理写实宪法、6 点审图门与 120Hz WebGL 引擎"
+  brand_color: "#060608"
+  default_prompt: "请用 $shouyeshen v2.0 为这个产品打造一个苹果纪录片级、严格遵循物理真实与工程科学性的 4K 实景滚动电影首页：优先锚定真实产品与真实工业场景，每帧通过 6 点物理科学审图门，接入 0.00ms GPU WebGL 丝滑舞台并完成桌面与手机真机验收。"

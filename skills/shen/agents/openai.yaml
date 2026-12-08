@@ -1,0 +1,5 @@
+interface:
+  display_name: "审美神 (shen) v2.1 · Infinity Apple Liquid Glass 跨平台界面标准"
+  short_description: "隶属 God Skill：独创 Infinity 液态玻璃×极简清晰审美引擎，覆盖网页、软件、AI 控制台与专业数据终端，含双端双主题视觉验收"
+  brand_color: "#060608"
+  default_prompt: "请按 $shen（审美神 · Infinity 风格）标准重新设计并重构这个界面：遵循 12 条苹果液态玻璃反 AI 视觉宪法与高清晰度排版体系，改造完成后运行 Playwright 桌面+手机亮暗双主题审计并逐张审图验收。"
