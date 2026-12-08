@@ -75,25 +75,38 @@ Infinity 是我们在多个真实生产级 AI / 金融 / 算力软件中打磨�
 
 ---
 
-## 🖥 真实效果与交互展厅
+## 🖥 真机实战效果示范（双神真实线上案例）
 
-### 1. Infinity 亮 / 暗双主题实机效果（2× Retina 真机渲染）
+### 1. 审美神 (`shen` · Infinity Style) — [MyFinanceAGI](https://myfinanceagi.com) 亮 / 暗双主题真机实拍
+完整展示雪花石膏 Light (`#F5F5F7`) × 深空黑曜石 Dark (`#060608`) 双主题共生、顶部单行悬浮液态玻璃胶囊 Dock、成对无字 3D 光学玻璃雕塑与悬浮遥测胶囊：
 
-| Apple Alabaster Light (`#F5F5F7`) | Apple Obsidian Dark (`#060608`) |
+| Apple Alabaster Light · 亮色模式 | Apple Obsidian Dark · 暗色模式 |
 | :---: | :---: |
-| ![Infinity Light Mode](./assets/preview-light.png) | ![Infinity Dark Mode](./assets/preview-dark.png) |
+| [![MyFinanceAGI Light Mode](./assets/showcase-shen-light.webp)](https://myfinanceagi.com) | [![MyFinanceAGI Dark Mode](./assets/showcase-shen-dark.webp)](https://myfinanceagi.com) |
 
-### 2. 本仓自带：零依赖交互式框架展厅
-仓库内置了 [`showcase/infinity-lab.html`](./showcase/infinity-lab.html)，下载后直接用浏览器双击打开，即可亲手体验 **Infinity Style** 的完整骨架：
-- 一键切换 **Apple Alabaster Light / Obsidian Dark** 双主题；
-- 实时滑动 **`GLASS_DEPTH` / `DENSITY`** 旋钮看界面变化；
-- 亲手点开零穿模液态玻璃胶囊下拉菜单、1px 发丝线数据矩阵与 Keynote 巨字证明区。
+👉 点击上图或访问 **[https://myfinanceagi.com](https://myfinanceagi.com)** 亲身体验真机双主题切换与高密度发丝线终端。
 
-### 3. 真实线上旗舰案例：MyFinanceAGI 首页
-由 **审美神 (`shen` · Infinity Style)** 完整打磨的真实线上生产案例：
+---
 
-- **MyFinanceAGI 官网首页**：[https://myfinanceagi.com](https://myfinanceagi.com)
-  - 完整呈现 **Infinity 风格** 的雪花石膏 Light / 深空黑曜石 Dark 双主题共生、顶部悬浮液态玻璃胶囊 Dock、零视觉噪音的高密度发丝线专业数据终端与 Keynote 级克制排版，点开即可亲身体验真机效果。
+### 2. 首页神 (`shouyeshen` · 4K 实景滚动电影) — [CosmicAGI.asia](https://cosmicagi.asia) 滚动动画实录
+全程零假科幻、0.00ms 预绑 GPU WebGL 120Hz 丝滑滚动演进，点开即可亲自往下滑体验全链路实景大片：
+
+<p align="center">
+  <a href="https://cosmicagi.asia">
+    <img src="./assets/showcase-shouyeshen-demo.webp" alt="ShouyeShen 4K Scroll-Cinema Demo — CosmicAGI.asia" width="100%" />
+  </a>
+</p>
+
+| Act 01 · 质检启程实景 | Act 03 · 42U 恒温冷通道 | Act 08 · 真机算力矩阵 |
+| :---: | :---: | :---: |
+| [![CosmicAGI Act 01](./assets/showcase-shouyeshen-act1.webp)](https://cosmicagi.asia) | [![CosmicAGI Act 03](./assets/showcase-shouyeshen-act3.webp)](https://cosmicagi.asia) | [![CosmicAGI Act 08](./assets/showcase-shouyeshen-act8.webp)](https://cosmicagi.asia) |
+
+👉 点击上图或访问 **[https://cosmicagi.asia](https://cosmicagi.asia)** 体验完整 4K 滚动电影首页。
+
+---
+
+### 3. 本地零依赖交互式组件展厅
+仓库同时附带 [`showcase/infinity-lab.html`](./showcase/infinity-lab.html)，克隆后用浏览器双击即可离线把玩 `GLASS_DEPTH` / `DENSITY` 旋钮、自定义液态玻璃下拉框与 1px 发丝线 Bento 骨架。
 
 ---
 
@@ -106,7 +119,11 @@ god-skill/
 ├── install.sh                                   # 跨 Agent 一键安装脚本（支持全装或 --only 单装）
 ├── assets/
 │   ├── god-skill-avatar.jpg                     # 品牌专属头像（Infinity 光学液态玻璃球）
-│   └── god-skill-banner.jpg                     # 视觉主横幅
+│   ├── god-skill-banner.jpg                     # 视觉主横幅
+│   ├── showcase-shen-light.webp                 # 审美神真机示范：MyFinanceAGI 亮色首页
+│   ├── showcase-shen-dark.webp                  # 审美神真机示范：MyFinanceAGI 暗色首页
+│   ├── showcase-shouyeshen-demo.webp            # 首页神动效示范：CosmicAGI.asia 滚动电影动画
+│   └── showcase-shouyeshen-act{1,3,8}.webp      # 首页神多幕高清静帧示范
 ├── showcase/
 │   └── infinity-lab.html                        # 零依赖 Infinity 交互框架展厅（双击即玩）
 └── skills/

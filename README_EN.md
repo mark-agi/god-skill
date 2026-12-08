@@ -73,25 +73,38 @@ We stand on the shoulders of extraordinary design and open-source engineering wo
 
 ---
 
-## 🖥 Live Showcase & Interactive Lab
+## 🖥 Real Production Showcases (Live Sites)
 
-### 1. Infinity Dual-Theme Real-Browser Previews (2× Retina)
+### 1. Aesthetic God (`shen` · Infinity Style) — [MyFinanceAGI](https://myfinanceagi.com) Light & Dark Parity
+Real production screenshots showing Apple Alabaster Light (`#F5F5F7`) & Obsidian Dark (`#060608`) parity, single-bar floating Liquid Glass Pill Dock, paired text-free 3D optical glass sculptures, and translucent telemetry pills:
 
-| Apple Alabaster Light (`#F5F5F7`) | Apple Obsidian Dark (`#060608`) |
+| Apple Alabaster Light Mode | Apple Obsidian Dark Mode |
 | :---: | :---: |
-| ![Infinity Light Mode](./assets/preview-light.png) | ![Infinity Dark Mode](./assets/preview-dark.png) |
+| [![MyFinanceAGI Light Mode](./assets/showcase-shen-light.webp)](https://myfinanceagi.com) | [![MyFinanceAGI Dark Mode](./assets/showcase-shen-dark.webp)](https://myfinanceagi.com) |
 
-### 2. Built-In Zero-Dependency Interactive Lab
-Open [`showcase/infinity-lab.html`](./showcase/infinity-lab.html) directly in any browser to test-drive the **Infinity Style** live:
-- Instant **Alabaster Light ↔ Obsidian Dark** switch
-- Live **`GLASS_DEPTH`** and **`DENSITY`** dials
-- Interactive custom **Liquid Glass Pill Dropdown** (zero native `<select>`), **1px Hairline Terminal Matrix**, and **Keynote Metrics Grid**
+👉 Visit **[https://myfinanceagi.com](https://myfinanceagi.com)** live to try dual-theme switching and the hairline data terminal.
 
-### 3. Featured Production Case Study: MyFinanceAGI Homepage
-A real production flagship crafted end-to-end with **Aesthetic God (`shen` · Infinity Style)**:
+---
 
-- **MyFinanceAGI**: [https://myfinanceagi.com](https://myfinanceagi.com)
-  - Showcases full **Infinity Style** execution in production—Alabaster Light & Obsidian Dark parity, floating Liquid Glass Pill Dock, zero-slop architectural `1px` hairline data terminal grammar, and keynote-grade restraint. Visit live to feel the clarity and responsiveness firsthand.
+### 2. Homepage God (`shouyeshen` · 4K Scroll-Cinema) — [CosmicAGI.asia](https://cosmicagi.asia) Live Scroll Demo
+Documentary-grade hardware & data-center scroll-driven cinema with 0.00ms pre-bound GPU WebGL rendering and zero fake sci-fi clutter:
+
+<p align="center">
+  <a href="https://cosmicagi.asia">
+    <img src="./assets/showcase-shouyeshen-demo.webp" alt="ShouyeShen 4K Scroll-Cinema Demo — CosmicAGI.asia" width="100%" />
+  </a>
+</p>
+
+| Act 01 · Hardware Dispatch | Act 03 · 42U Cold Aisle | Act 08 · Bare-Metal Matrix |
+| :---: | :---: | :---: |
+| [![CosmicAGI Act 01](./assets/showcase-shouyeshen-act1.webp)](https://cosmicagi.asia) | [![CosmicAGI Act 03](./assets/showcase-shouyeshen-act3.webp)](https://cosmicagi.asia) | [![CosmicAGI Act 08](./assets/showcase-shouyeshen-act8.webp)](https://cosmicagi.asia) |
+
+👉 Visit **[https://cosmicagi.asia](https://cosmicagi.asia)** live and scroll through the full 4K cinema sequence.
+
+---
+
+### 3. Local Zero-Dependency Interactive Lab
+Also includes [`showcase/infinity-lab.html`](./showcase/infinity-lab.html) for offline experimentation with `GLASS_DEPTH` / `DENSITY` dials, custom Liquid Glass dropdowns, and `1px` hairline bento primitives.
 
 ---
 
